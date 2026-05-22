@@ -1,7 +1,8 @@
-import 'package:product_app/data/models/product_model.dart';
+import '../models/product_model.dart';
 
-class ProductCacheDatasource {
+class ProductCacheService {
   List<ProductModel>? _cache;
+
   void save(List<ProductModel> products) {
     _cache = products;
   }
